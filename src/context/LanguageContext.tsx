@@ -111,7 +111,7 @@ const translations: Record<Language, Record<string, TranslationValue>> = {
             githubBtn: "Veja mais no GitHub"
         },
         skills: {
-            title: "Hard Skills",
+            title: "Habilidades",
             subtitle: "FRONTEND / BACKEND / FERRAMENTAS / NUVEM / METODOLOGIAS"
         },
         contact: {
