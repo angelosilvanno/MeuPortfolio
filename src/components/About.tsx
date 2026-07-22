@@ -18,7 +18,7 @@ const About: React.FC = () => {
                     <div className="relative shrink-0 w-full max-w-70 md:max-w-80 bg-slate-100 rounded-4xl overflow-hidden shadow-lg border border-slate-200/60 group flex items-center justify-center p-4">
                         <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,rgba(79,70,229,0.12),transparent_70%)]"></div>
                         <img 
-                            src="/image/angelo.png" 
+                            src="/image/angelo.JPG" 
                             alt="Ângelo Silvano" 
                             loading="lazy" 
                             className="relative w-full h-full object-contain p-2 transition-transform duration-700 group-hover:scale-105" 
