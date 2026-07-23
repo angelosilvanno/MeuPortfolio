@@ -100,7 +100,7 @@ const translations: Record<Language, Record<string, TranslationValue>> = {
             },
             proj5: {
                 title: "FilaZero",
-                desc: "O FilaZero é um software feito para organizar e modernizar as filas presenciais em órgãos públicos e clínicas. Permite entrada na fila online e acompanhamento em tempo real.",
+                desc: "O FilaZero é um sistema inteligente projetado para otimizar, organizar e modernizar o fluxo de atendimento presencial em órgãos públicos e clínicas médicas. Com ele, os cidadãos e pacientes podem entrar em filas virtuais de forma remota, acompanhar o status da senha e a estimativa de tempo de espera em tempo real, reduzindo aglomerações e melhorando significativamente a experiência de atendimento.",
                 items: ["Entrada na fila de forma online e simplificada.", "Acompanhamento da posição e tempo de espera em tempo real."]
             },
             proj6: {
@@ -212,7 +212,7 @@ const translations: Record<Language, Record<string, TranslationValue>> = {
             },
             proj5: {
                 title: "FilaZero",
-                desc: "FilaZero is software designed to organize and modernize in-person queues in public institutions and healthcare clinics. It allows users to join a queue online and track their position in real time.",
+                desc: "FilaZero is a smart system designed to optimize, organize, and modernize the flow of in-person services in public institutions and medical clinics. It allows citizens and patients to join virtual queues remotely, track ticket status and estimated waiting times in real time, reducing crowding and significantly improving the overall service experience.",
                 items: ["Join the queue online in a simplified way.", "Real-time tracking of position and estimated wait time."]
             },
             proj6: {
