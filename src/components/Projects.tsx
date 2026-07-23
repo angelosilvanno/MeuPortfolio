@@ -195,15 +195,15 @@ const Projects: React.FC = () => {
                                 </ul>
                             </div>
                             <div className="pt-2 border-t border-slate-50 mt-auto">
-                                <div className="flex flex-wrap gap-2 mb-4 mt-4">
+                               <div className="flex flex-wrap gap-2 mb-4 mt-4">
+                                    <span title="Vite" className="bg-slate-50 p-2.5 rounded-xl border border-slate-100 flex items-center justify-center group-hover:border-slate-300 transition-all">
+                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" className="w-6 h-6" alt="Vite" />
+                                    </span>
+                                    <span title="Tailwind CSS" className="bg-slate-50 p-2.5 rounded-xl border border-slate-100 flex items-center justify-center group-hover:border-slate-300 transition-all">
+                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" className="w-6 h-6" alt="Tailwind CSS" />
+                                    </span>
                                     <span title="TypeScript" className="bg-slate-50 p-2.5 rounded-xl border border-slate-100 flex items-center justify-center group-hover:border-slate-300 transition-all">
                                         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" className="w-6 h-6" alt="TypeScript" />
-                                    </span>
-                                    <span title="CSS3" className="bg-slate-50 p-2.5 rounded-xl border border-slate-100 flex items-center justify-center group-hover:border-slate-300 transition-all">
-                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" className="w-6 h-6" alt="CSS3" />
-                                    </span>
-                                    <span title="HTML5" className="bg-slate-50 p-2.5 rounded-xl border border-slate-100 flex items-center justify-center group-hover:border-slate-300 transition-all">
-                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" className="w-6 h-6" alt="HTML5" />
                                     </span>
                                 </div>
                                 <div className="flex gap-3">
