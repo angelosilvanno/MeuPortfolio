@@ -99,9 +99,9 @@ const translations: Record<Language, Record<string, TranslationValue>> = {
                 items: ["Cardápio visual imersivo com fotografias detalhadas.", "Fluxo de adição ao carrinho e checkout simplificado."]
             },
             proj5: {
-                title: "RunTech",
-                desc: "O RunTech é um e-commerce que criei focado em quem pratica corrida, garantindo uma experiência de compra completa e fluida. O design foi pensado para passar energia e confiança ao atleta.",
-                items: ["Fluxo completo desde a escolha no catálogo até o checkout.", "Filtros por categoria e sistema de busca dinâmica eficiente."]
+                title: "FilaZero",
+                desc: "O FilaZero é um software feito para organizar e modernizar as filas presenciais em órgãos públicos e clínicas. Permite entrada na fila online e acompanhamento em tempo real.",
+                items: ["Entrada na fila de forma online e simplificada.", "Acompanhamento da posição e tempo de espera em tempo real."]
             },
             proj6: {
                 title: "O Show do Código",
@@ -211,9 +211,9 @@ const translations: Record<Language, Record<string, TranslationValue>> = {
                 items: ["Immersive visual menu with detailed photography.", "Simplified add-to-cart and checkout flow."]
             },
             proj5: {
-                title: "RunTech",
-                desc: "An e-commerce I created focused on runners, ensuring a complete and fluid shopping experience. The design was thought to convey energy and confidence to the athlete.",
-                items: ["Complete flow from catalog selection to checkout.", "Category filters and efficient dynamic search system."]
+                title: "FilaZero",
+                desc: "FilaZero is software designed to organize and modernize in-person queues in public institutions and healthcare clinics. It allows users to join a queue online and track their position in real time.",
+                items: ["Join the queue online in a simplified way.", "Real-time tracking of position and estimated wait time."]
             },
             proj6: {
                 title: "The Code Show",
