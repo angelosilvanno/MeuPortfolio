@@ -249,7 +249,7 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     const t = (path: string, ...args: (string | number)[]): any => {
         const keys = path.split('.');
         
-        const result = keys.reduce((prev: TranslationValue | undefined, curr: string) => {
+       const result = keys.reduce((prev: TranslationValue | undefined, curr: string) => {
             if (prev && typeof prev === 'object' && !Array.isArray(prev)) {
                 return (prev as Record<string, TranslationValue>)[curr];
             }
