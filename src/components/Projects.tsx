@@ -51,12 +51,12 @@ const Projects: React.FC = () => {
                         </div>
                     </div>
 
-                    {/* Projeto 2: FootCoder */}
+                    {/* Projeto 2: Fernandes Assessoria Contábil e Administrativa */}
                     <div className="bg-white shadow-sm rounded-4xl hover:shadow-[0_20px_50px_rgba(0,0,0,0.08)] transition-all duration-500 border border-slate-100 flex flex-col h-full overflow-hidden group">
                         <div className="h-56 bg-slate-50/50 border-b border-slate-100 w-full overflow-hidden relative flex items-center justify-center">
-                            <img src="/image/projects/foot-coder.png" className="w-full h-full object-cover object-center transition-all duration-700 group-hover:scale-105" alt="FootCoder" />
+                            <img src="/image/projects/fernandes-assessoria.png" className="w-full h-full object-cover object-center transition-all duration-700 group-hover:scale-105" alt="Fernandes Assessoria Contábil e Administrativa" />
                             <div className="absolute inset-0 bg-slate-950/20 opacity-0 group-hover:opacity-100 backdrop-blur-[1px] transition-all duration-500 flex items-center justify-center">
-                                <a href="https://foot-coder.vercel.app/" target="_blank" rel="noopener noreferrer" className="bg-white text-slate-950 text-[10px] font-black uppercase tracking-widest px-6 py-2 rounded-full shadow-2xl transform translate-y-4 group-hover:translate-y-0 transition-all duration-500 hover:bg-slate-950 hover:text-white border border-transparent hover:border-slate-700">Site</a>
+                                <a href="https://www.fernandesassessoria.cnt.br" target="_blank" rel="noopener noreferrer" className="bg-white text-slate-950 text-[10px] font-black uppercase tracking-widest px-6 py-2 rounded-full shadow-2xl transform translate-y-4 group-hover:translate-y-0 transition-all duration-500 hover:bg-slate-950 hover:text-white border border-transparent hover:border-slate-700">Site</a>
                             </div>
                         </div>
                         <div className="p-5 md:p-7 flex flex-col grow">
@@ -70,24 +70,21 @@ const Projects: React.FC = () => {
                             </div>
                             <div className="pt-2 border-t border-slate-50 mt-auto">
                                 <div className="flex flex-wrap gap-2 mb-4 mt-4">
-                                    <span title="HTML5" className="bg-slate-50 p-2.5 rounded-xl border border-slate-100 flex items-center justify-center group-hover:border-slate-300 transition-all">
-                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" className="w-6 h-6" alt="HTML5" />
+                                    <span title="Angular" className="bg-slate-50 p-2.5 rounded-xl border border-slate-100 flex items-center justify-center group-hover:border-slate-300 transition-all">
+                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" className="w-6 h-6" alt="Angular" />
                                     </span>
-                                    <span title="CSS3" className="bg-slate-50 p-2.5 rounded-xl border border-slate-100 flex items-center justify-center group-hover:border-slate-300 transition-all">
-                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" className="w-6 h-6" alt="CSS3" />
+                                    <span title="TypeScript" className="bg-slate-50 p-2.5 rounded-xl border border-slate-100 flex items-center justify-center group-hover:border-slate-300 transition-all">
+                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" className="w-6 h-6" alt="TypeScript" />
                                     </span>
-                                    <span title="JavaScript" className="bg-slate-50 p-2.5 rounded-xl border border-slate-100 flex items-center justify-center group-hover:border-slate-300 transition-all">
-                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" className="w-6 h-6" alt="JavaScript" />
-                                    </span>
-                                    <span title="Bootstrap" className="bg-slate-50 p-2.5 rounded-xl border border-slate-100 flex items-center justify-center group-hover:border-slate-300 transition-all">
-                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" className="w-6 h-6" alt="Bootstrap" />
+                                    <span title="Tailwind CSS" className="bg-slate-50 p-2.5 rounded-xl border border-slate-100 flex items-center justify-center group-hover:border-slate-300 transition-all">
+                                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" className="w-6 h-6" alt="Tailwind CSS" />
                                     </span>
                                 </div>
                                 <div className="flex gap-3">
-                                    <a href="https://foot-coder.vercel.app/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-3 bg-slate-950 hover:bg-slate-900 text-white text-[10px] font-black uppercase tracking-[0.2em] py-3.5 px-10 rounded-xl transition-all shadow-lg active:scale-95 border border-slate-800">
+                                    <a href="https://www.fernandesassessoria.cnt.br" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-3 bg-slate-950 hover:bg-slate-900 text-white text-[10px] font-black uppercase tracking-[0.2em] py-3.5 px-10 rounded-xl transition-all shadow-lg active:scale-95 border border-slate-800">
                                         {t('projects.viewProject')} <i className="fas fa-arrow-right text-[8px] group-hover:translate-x-0.5 transition-transform"></i>
                                     </a>
-                                    <a href="https://github.com/angelosilvanno/FootCoder" target="_blank" rel="noopener noreferrer" className="px-4 py-3 border-2 border-slate-100 text-slate-400 rounded-xl hover:text-slate-950 hover:border-slate-950 transition-all active:scale-95">
+                                    <a href="https://github.com/angelosilvanno" target="_blank" rel="noopener noreferrer" className="px-4 py-3 border-2 border-slate-100 text-slate-400 rounded-xl hover:text-slate-950 hover:border-slate-950 transition-all active:scale-95">
                                         <i className="fab fa-github text-lg"></i>
                                     </a>
                                 </div>
@@ -223,7 +220,7 @@ const Projects: React.FC = () => {
                         <div className="h-56 bg-slate-50/50 border-b border-slate-100 w-full overflow-hidden relative flex items-center justify-center">
                            <img src="/image/projects/show-do-codigo.png" className="w-full h-full object-cover object-center transition-all duration-700 group-hover:scale-105" alt="O Show do Código" />
                             <div className="absolute inset-0 bg-slate-950/20 opacity-0 group-hover:opacity-100 backdrop-blur-[1px] transition-all duration-500 flex items-center justify-center">
-                                <a href="https://showdocodigo.vercel.app/" target="_blank" rel="noopener noreferrer" className="bg-white text-slate-950 text-[10px] font-black uppercase tracking-widest px-6 py-2 rounded-full shadow-2xl transform translate-y-4 group-hover:translate-y-0 transition-all duration-500 hover:bg-slate-950 hover:text-white">Site</a>
+                                <a href="https://showdocodigo.vercel.app/" target="_blank" rel="noopener noreferrer" className="bg-white text-slate-950 text-[10px] font-black uppercase tracking-widest px-6 py-2 rounded-full shadow-2xl transform translate-y-4 group-hover:translate-y-0 transition-all duration-500 hover:bg-slate-950 hover:text-white border border-transparent hover:border-slate-700">Site</a>
                             </div>
                         </div>
                         <div className="p-5 md:p-7 flex flex-col grow">

@@ -84,9 +84,12 @@ const translations: Record<Language, Record<string, TranslationValue>> = {
                 items: ["Filtros inteligentes por categoria e local do achado.", "Integração em tempo real para busca de pertences."]
             },
             proj2: {
-                title: "FootCoder",
-                desc: "Criei esta loja de camisetas de futebol com o foco em simular um fluxo de compra real e completo. O objetivo foi garantir uma experiência intuitiva para o torcedor que busca praticidade na escolha do seu manto.",
-                items: ["Catálogo organizado com visualização clara dos produtos.", "Carrinho de compras funcional para gerenciamento dinâmico."]
+            title: "Fernandes Assessoria e Administrativa",
+            desc: "Landing page institucional desenvolvida para a Fernandes Assessoria e Administrativa, com foco na apresentação da empresa e de seus serviços para órgãos públicos e municípios da região.",
+                items: [
+                  "Apresentação institucional dos serviços contábeis e administrativos.",
+                  "Estrutura responsiva adaptada para celular e computador."
+                ]
             },
             proj3: {
                 title: "Lógica Quiz",
@@ -197,9 +200,9 @@ const translations: Record<Language, Record<string, TranslationValue>> = {
                 items: ["Smart filters by category and location.", "Real-time integration for belongings search."]
             },
             proj2: {
-                title: "FootCoder",
-                desc: "Created this football jersey store focused on simulating a real and complete purchase flow. The goal was to ensure an intuitive experience for fans seeking practicality when choosing their jersey.",
-                items: ["Organized catalog with clear product visualization.", "Functional cart for dynamic management."]
+                title: "Fernandes Accounting and Administrative",
+                desc: "Institutional landing page developed for Fernandes Accounting and Administrative, focused on presenting the company and its services to public agencies and municipalities across the region.",
+                items: ["Institutional presentation of accounting and administrative services.", "Responsive structure adapted for mobile and desktop."]
             },
             proj3: {
                 title: "Logic Quiz",
