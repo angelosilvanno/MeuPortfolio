@@ -45,7 +45,17 @@ const translations: Record<Language, Record<string, TranslationValue>> = {
         experience: {
             title: "Experiência",
             exp1: {
-                title: "Desenvolvedor Front-End | Bolsista",
+                title: "Desenvolvedor Full Stack",
+                sub: "Fernandes Assessoria e Administrativa",
+                date: "Set/2025 — Atual",
+                desc: [
+                    "Desenvolvo e atualizo o site da empresa utilizando Angular, TypeScript e Tailwind CSS.",
+                    "Garanto que todas as páginas abram rápido e funcionem bem tanto no celular quanto no computador.",
+                    "Aplico ajustes de SEO para o site ser encontrado com facilidade nas pesquisas do Google."
+                ]
+            },
+            exp2: {
+                title: "Desenvolvedor Front-End",
                 sub: "Projeto Carcará | LISA - UFERSA",
                 date: "Fev/2025 — Ago/2025",
                 desc: [
@@ -54,24 +64,14 @@ const translations: Record<Language, Record<string, TranslationValue>> = {
                     "Trabalhei em conjunto com a equipe participando das definições e entregas por etapa."
                 ]
             },
-            exp2: {
-                title: "Monitor de Disciplina | Apoio Acadêmico",
+            exp3: {
+                title: "Monitor de Disciplina",
                 sub: "Qualidade de Software | UFERSA",
                 date: "Jul/2024 — Nov/2024",
                 desc: [
                     "Auxiliei o professor na correção de atividades e avaliações da disciplina.",
                     "Apoiei alunos na resolução de dúvidas sobre os conteúdos trabalhados em sala.",
                     "Reforcei conceitos práticos de usabilidade e manutenibilidade de software."
-                ]
-            },
-            exp3: {
-                title: "Desenvolvedor Front-End | Freelancer",
-                sub: "CraftSix",
-                date: "Dez/2023 — Fev/2024",
-                desc: [
-                    "Desenvolvi interfaces web e landing pages voltadas à apresentação de serviços.",
-                    "Estruturei layouts responsivos com foco em clareza visual e organização das informações.",
-                    "Implementei componentes modernos priorizando a performance e a experiência do usuário."
                 ]
             }
         },
@@ -123,7 +123,8 @@ const translations: Record<Language, Record<string, TranslationValue>> = {
             formTitle: "Envie uma mensagem",
             labels: { name: "Seu Nome", email: "Seu E-mail", message: "Sua Mensagem" },
             placeholders: { name: "Como te chamam?", email: "seu@email.com", message: "No que eu posso te ajudar hoje?" },
-            button: "Enviar Proposta"
+            button: "Enviar Proposta",
+            status: { success: "Mensagem enviada com sucesso!", error: "Ops! Ocorreu um erro ao enviar. Tente novamente." }
         }
     },
     en: {
@@ -157,7 +158,17 @@ const translations: Record<Language, Record<string, TranslationValue>> = {
         experience: {
             title: "Experience",
             exp1: {
-                title: "Front-End Developer | Scholarship Holder",
+                title: "Full Stack Developer",
+                sub: "Fernandes Assessoria e Administrativa",
+                date: "Sep/2025 — Present",
+                desc: [
+                    "Develop and update the company website using Angular, TypeScript, and Tailwind CSS.",
+                    "Ensure all pages load fast and work seamlessly on both mobile and desktop devices.",
+                    "Apply SEO adjustments to help the website get easily found on Google searches."
+                ]
+            },
+            exp2: {
+                title: "Front-End Developer",
                 sub: "Carcará Project | LISA - UFERSA",
                 date: "Feb/2025 — Aug/2025",
                 desc: [
@@ -166,24 +177,14 @@ const translations: Record<Language, Record<string, TranslationValue>> = {
                     "Worked within a team participating in stage definitions and deliveries."
                 ]
             },
-            exp2: {
-                title: "Teaching Assistant | Academic Support",
+            exp3: {
+                title: "Teaching Assistant",
                 sub: "Software Quality | UFERSA",
                 date: "Jul/2024 — Nov/2024",
                 desc: [
                     "Assisted the professor in grading activities and course evaluations.",
                     "Supported students in resolving doubts regarding classroom content.",
                     "Reinforced practical concepts of software usability and maintainability."
-                ]
-            },
-            exp3: {
-                title: "Front-End Developer | Freelancer",
-                sub: "CraftSix",
-                date: "Dec/2023 — Feb/2024",
-                desc: [
-                    "Developed web interfaces and landing pages for service presentation.",
-                    "Structured responsive layouts focusing on visual clarity and information organization.",
-                    "Implemented modern components prioritizing performance and user experience."
                 ]
             }
         },
@@ -223,19 +224,20 @@ const translations: Record<Language, Record<string, TranslationValue>> = {
             githubBtn: "See more on GitHub"
         },
         skills: {
-            title: "Hard Skills",
+            title: "Skills",
             subtitle: "FRONTEND / BACKEND / TOOLS / CLOUD / METHODOLOGIES"
         },
         contact: {
             title: "Let's Talk?",
             availability: "Availability",
-            statusText: "Open for new projects",
+            statusText: "Open to new projects",
             emailLabel: "Email",
             whatsappLabel: "WhatsApp",
             formTitle: "Send a message",
             labels: { name: "Your Name", email: "Your Email", message: "Your Message" },
             placeholders: { name: "What's your name?", email: "your@email.com", message: "How can I help you today?" },
-            button: "Send Proposal"
+            button: "Send Proposal",
+            status: { success: "Message sent successfully!", error: "Oops! An error occurred while sending. Please try again." }
         }
     }
 };
