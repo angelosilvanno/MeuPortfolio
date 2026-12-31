@@ -163,7 +163,7 @@ const translations: Record<Language, Record<string, TranslationValue>> = {
             exp1: {
                 title: "Full Stack Developer",
                 sub: "Fernandes Assessoria e Administrativa",
-                date: "Sep/2025 — Present",
+                date: "Sep/2026 — Present",
                 desc: [
                     "Develop and update the company website using Angular, TypeScript, and Tailwind CSS.",
                     "Ensure all pages load fast and work seamlessly on both mobile and desktop devices.",
