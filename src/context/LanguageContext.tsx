@@ -26,7 +26,7 @@ const translations: Record<Language, Record<string, TranslationValue>> = {
         },
         about: {
             title: "Sobre Mim",
-            para1: "Sou um Desenvolvedor Full Stack apaixonado por construir aplicações web escaláveis e de alta performance. Com {0} anos de experiência no ecossistema Front-End e sólida formação em Tecnologia da Informação pela UFERSA, hoje domino o ciclo completo de desenvolvimento utilizando Node.js, TypeScript e React.",
+            para1: "Sou um Desenvolvedor Full Stack apaixonado por construir aplicações web escaláveis e de alta performance. Sou formado em Bacharelado em Tecnologia da Informação pela Universidade Federal Rural do Semi-Árido (UFERSA). Com {0} anos de experiência no ecossistema Front-End, hoje domino o ciclo completo de desenvolvimento utilizando Node.js, TypeScript e React.",
             para2: "Minha vivência com Qualidade de Software moldou um diferencial técnico raro: aplico normas rigorosas de usabilidade e manutenibilidade (como a ISO/IEC 25010) em todo código que escrevo.",
             para3: "Após entregar soluções reais para laboratórios de inovação (Projeto Carcará - LISA) e otimizar performances para clientes (CraftSix), meu foco atual é unir interfaces intuitivas com arquiteturas sólidas, limpas e seguras.",
             certificationsTitle: "Certificações",
@@ -84,11 +84,11 @@ const translations: Record<Language, Record<string, TranslationValue>> = {
                 items: ["Filtros inteligentes por categoria e local do achado.", "Integração em tempo real para busca de pertences."]
             },
             proj2: {
-            title: "Fernandes Assessoria e Administrativa",
-            desc: "Landing page institucional desenvolvida para a Fernandes Assessoria e Administrativa, com foco na apresentação da empresa e de seus serviços para órgãos públicos e municípios da região.",
+                title: "Fernandes Assessoria e Administrativa",
+                desc: "Landing page institucional desenvolvida para a Fernandes Assessoria e Administrativa, com foco na apresentação da empresa e de seus serviços para órgãos públicos e municípios da região.",
                 items: [
-                  "Apresentação institucional dos serviços contábeis e administrativos.",
-                  "Estrutura responsiva adaptada para celular e computador."
+                    "Apresentação institucional dos serviços contábeis e administrativos.",
+                    "Estrutura responsiva adaptada para celular e computador."
                 ]
             },
             proj3: {
@@ -142,7 +142,7 @@ const translations: Record<Language, Record<string, TranslationValue>> = {
         },
         about: {
             title: "About Me",
-            para1: "I am a Full Stack Developer passionate about building scalable, high-performance web applications. With {0} years of experience in the Front-End ecosystem and a solid background in IT from UFERSA, I now master the full development cycle using Node.js, TypeScript and React.",
+            para1: "I am a Full Stack Developer passionate about building scalable, high-performance web applications. I hold a Bachelor's Degree in Information Technology from the Federal Rural University of the Semi-Arid (UFERSA). With {0} years of experience in the Front-End ecosystem, I now master the full development cycle using Node.js, TypeScript and React.",
             para2: "My experience with Software Quality has shaped a rare technical differentiator: I apply rigorous usability and maintainability standards (such as ISO/IEC 25010) to every code I write.",
             para3: "After delivering real solutions for innovation labs (Project Carcará - LISA) and optimizing performance for clients (CraftSix), my current focus is uniting intuitive interfaces with solid, clean and secure architectures.",
             certificationsTitle: "Certifications",
